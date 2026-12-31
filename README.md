@@ -24,3 +24,7 @@ This project focuses on analysing retail sales data to understand customer purch
 
 ## Conclusion
 This project demonstrates the use of Excel for analysing retail sales data and generating meaningful business insights.
+
+## Dashboard Preview
+![Vrinda Sales Dashboard](Vrinda-Sales-Dashboard.png)
+
