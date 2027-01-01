@@ -26,7 +26,7 @@ This project focuses on analysing retail sales data to understand customer purch
 This project demonstrates the use of Excel for analysing retail sales data and generating meaningful business insights.
 
 ## Dashboard Preview
-![Vrinda SalesDashboard](dashboard.png)
+![Vrinda SalesDashboard](Dashboard.png)
 ## Dashboard Visualizations
 
 1. *Monthly Sales and Orders:* Bar chart showing month-wise sales and order trends.
