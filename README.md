@@ -4,6 +4,12 @@
 Analyse Vrinda Store's annual sales to understand customers
 and find where sales can grow.
 
+## Data Cleaning
+- Standardised gender values to Men and Women.
+- Converted text quantities into numbers.
+- Created an Age Group column (Teen, Adult, Senior).
+- Extracted Month from the order date.
+
 ## Tools Used
 Microsoft Excel: data cleaning, pivot tables,
 pivot charts and slicers
